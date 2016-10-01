@@ -1,0 +1,33 @@
+Bili support 3 kinds of configuration file, `.bilirc`, `package.json` or even `bili.config.js`.
+
+## .bilirc
+
+It's a simple json file with your options there, like:
+
+```json
+{
+  "entry": "./src/index.ts"
+}
+```
+
+## package.json
+
+Similar to `.bilirc`, but options lie under key `bili`:
+
+```json
+{
+  "bili": {
+    "jsCompiler": "typescript"
+  }
+}
+```
+
+## bili.config.js
+
+Sometimes you need the power of JavaScript, so there `bili.config.js` is:
+
+```js
+module.exports = {
+  jsCompiler: require('rollup-plugin-coffee-script')({})
+}
+```
