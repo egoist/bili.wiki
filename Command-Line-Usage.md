@@ -41,4 +41,6 @@ bili --format umd --compress
 ```bash
 # eg, for a library like Vue.js
 bili --format umd --module-name Vue
+# it writes dist/vue.js
+# and window.Vue is available
 ```
