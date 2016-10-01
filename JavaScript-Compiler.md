@@ -1,4 +1,4 @@
-By default Bili uses `buble` to compile ESnext code down to ES5, but Bili also provides other built-in transpiler via plugin, like `babel` or `typescript`:
+By default Bili uses `buble` to compile ESnext code down to ES5, but Bili also provides other transpiler via plugin, like `babel` or `typescript`:
 
 ```bash
 npm install -g bili-babel
