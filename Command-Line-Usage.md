@@ -24,7 +24,7 @@ $ bili -h
 --help, -h          Output help (You are here!)
 ```
 
-In fact all options in [JavaScript API](https://github.com/rollup/rollup/wiki/JavaScript-API) are available in command-line, except for those you need to use javascript to describe.
+In fact all options in [JavaScript API](https://github.com/universe-denpa/bili/wiki/JavaScript-API) are available in command-line, except for those you need to use javascript to describe.
 
 ## Examples
 
