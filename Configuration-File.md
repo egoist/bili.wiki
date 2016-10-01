@@ -1,4 +1,4 @@
-Bili support 3 kinds of configuration file, `.bilirc`, `package.json` or even `bili.config.js`.
+Bili supports 3 kinds of configuration file, `.bilirc`, `package.json` or even `bili.config.js`.
 
 ## .bilirc
 
