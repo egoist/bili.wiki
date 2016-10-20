@@ -20,6 +20,7 @@ $ bili -h
 --jsnext            Respect jsnext field in package.json as resolving node_modules
 --alias             Add alias option
 --replace           Add replace option
+--exports           Specific what export mode to use
 --version, -v       Output version
 --help, -h          Output help (You are here!)
 ```
