@@ -63,6 +63,13 @@ Default: `false`
 
 Generate soucemaps for `cjs` and `umd` builds, note that when option `compress` is set to `true` it will always generate sourcemaps for compressed file:
 
+### exports
+
+Type: `string`<br>
+Default: `default`
+
+[Specific what export mode to use](https://github.com/rollup/rollup/wiki/JavaScript-API#exports).
+
 ### watch
 
 Type: `boolean`<br>
