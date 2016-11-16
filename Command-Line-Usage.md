@@ -29,7 +29,7 @@ In fact all options in [JavaScript API](https://github.com/universe-denpa/bili/w
 
 ## Examples
 
-### Generating `umd` format bundle and compressed file.
+### Generate `umd` format bundle and compressed file.
 
 ```bash
 # entry is src/index.js, dest dir is dist/
@@ -37,11 +37,17 @@ bili --format umd --compress
 # it writes dist/index.js dist/index.min.js dist/index.min.js.map 
 ```
 
-### Generating `umd` format bundle with custom module name:
+### Generate `umd` format bundle with custom module name:
 
 ```bash
 # eg, for a library like Vue.js
 bili --format umd --module-name Vue
 # it writes dist/vue.js
 # and window.Vue is available
+```
+
+### Generate `commonjs` and `umd` and `umd-compress` files:
+
+```bash
+bili --format cjs --format umd --compress
 ```
