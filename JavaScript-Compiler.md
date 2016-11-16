@@ -7,3 +7,5 @@ module.exports = {
   })
 }
 ```
+
+If you are using the default compiler which is `buble`, [check out all its options](https://github.com/universe-denpa/bili/wiki/JavaScript-API#buble).
