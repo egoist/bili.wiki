@@ -1,6 +1,6 @@
 You might wonder why we need CommonJS while UMD is good enough for both Node.js and Browser environment.
 
-The reason is we will bundle dependencies together with your library code, which is good for using in Browser. But we treat them as external dependencies in CommonJS mode, thus your bundle can be very small.
+The reason is in UMD mode we will bundle dependencies together with your library code, which is good for using in Browser. But we treat them as external dependencies in CommonJS mode, thus your bundle can be very small.
 
 So the final solution is, if you do wanna use your library in Browser directly, you can:
 
