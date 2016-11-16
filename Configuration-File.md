@@ -1,5 +1,7 @@
 Bili supports 3 kinds of configuration file, `.bilirc`, `package.json` or even `bili.config.js`.
 
+These three files will be checked in order and loaded automatically if one of them exists.
+
 ## .bilirc
 
 It's a simple json file with your options there, like:
