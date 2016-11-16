@@ -77,7 +77,11 @@ Default: `false`
 
 Run Rollup in watch mode, which means you will have faster incremental builds.
 
-### buble.transforms
+### buble
+
+Options for `rollup-plugin-buble`.
+
+#### buble.transforms
 
 Type: `object`<br>
 Default:
@@ -91,21 +95,21 @@ Default:
 
 Apply custom transform rules to `buble` options.
 
-### buble.jsx
+#### buble.jsx
 
 Type: `string`
 
 Buble supports JSX, and you can specific a custom JSX pragma, eg: `h`.
 
 
-### buble.async
+#### buble.async
 
 Type: `boolean`<br>
 Default: `true`
 
 Transform `async/await` to generator function, defaults to `true`. This is independently using `async-to-gen`.
 
-### buble.target
+#### buble.target
 
 Type: `object`
 
