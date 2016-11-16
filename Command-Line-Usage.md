@@ -49,5 +49,5 @@ bili --format umd --module-name Vue
 ### Generate `commonjs` and `umd` and `umd-compress` files:
 
 ```bash
-bili --format cjs --format umd --compress
+bili --format cjs --format umd --compress --module-name Vue
 ```
