@@ -19,7 +19,7 @@ Similar to `.bilirc`, but options lie under key `bili`:
 ```json
 {
   "bili": {
-    "jsCompiler": "typescript"
+    "format": "umd"
   }
 }
 ```
