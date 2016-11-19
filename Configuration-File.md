@@ -23,3 +23,9 @@ module.exports = {
   jsCompiler: require('rollup-plugin-coffee-script')({})
 }
 ```
+
+If you want to set a different path to config file, use:
+
+```bash
+bili --config path/to/config.js
+```
