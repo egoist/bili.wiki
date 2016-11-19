@@ -63,6 +63,13 @@ Default: `false`
 
 Generate soucemaps for `cjs` and `umd` builds, note that when option `compress` is set to `true` it will always generate sourcemaps for compressed file:
 
+### flow
+
+Type: `boolean`<br>
+Default: `undefined`
+
+Remove flow type annotations.
+
 ### exports
 
 Type: `string`<br>
