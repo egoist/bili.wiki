@@ -1,16 +1,6 @@
-Bili supports 3 kinds of configuration file, `.bilirc`, `package.json` or even `bili.config.js`.
+You can set options in `bili.config.js`.
 
-These three files will be checked in `bili.config.js > .bilirc > package.json` order and loaded automatically if one of them exists.
-
-## .bilirc
-
-It's a simple json file with your options there, like:
-
-```json
-{
-  "entry": "./src/index.ts"
-}
-```
+You can also set options with `bili` field in `package.json`.
 
 ## package.json
 
