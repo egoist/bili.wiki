@@ -20,7 +20,7 @@ Sometimes you need the power of JavaScript, so there `bili.config.js` is:
 
 ```js
 module.exports = {
-  jsCompiler: require('rollup-plugin-coffee-script')({})
+  js: 'typescript'
 }
 ```
 
